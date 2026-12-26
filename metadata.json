@@ -1,0 +1,6 @@
+{
+  "name": "Mini Sniper: Stickman FPS",
+  "description": "Juego móvil casual de francotirador en primera persona con gráficos 3D ligeros, misiones variadas y personajes Stickman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
